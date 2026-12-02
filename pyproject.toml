@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "VibeRig"
-version = "0.0.21"
+version = "0.0.22"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -14,14 +14,14 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
     "codespell==2.4.3",
-    "deadcode==2.6.0",
+    "deadcode==2.7.0",
     "ipython==9.18.1",
     "mypy==2.4.1",
     "pandas-stubs==3.1.0.261029",
     "pyright==1.1.414",
     "pytest==9.2.0",
-    "ruff==0.17.4",
-    "ty==0.0.99",
+    "ruff==0.17.6",
+    "ty==1.0.0",
 ]
 
 [project.urls]
