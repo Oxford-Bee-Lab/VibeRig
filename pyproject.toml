@@ -118,6 +118,7 @@ exclude = [
     "venv",
 ]
 pretty = true
+enable_error_code = ["exhaustive-match"] # Require match statements to handle every case.
 
 # expidite_rpi ships without a py.typed marker / stubs.
 [[tool.mypy.overrides]]
